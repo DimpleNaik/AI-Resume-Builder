@@ -1,0 +1,75 @@
+# =========================
+# Node / React Native
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.expo/
+.expo-shared/
+dist/
+build/
+android/app/build/
+ios/build/
+ios/Pods/
+*.keystore
+*.jks
+
+# React Native specific
+*.iml
+.gradle/
+.idea/
+local.properties
+*.log
+*.tmp
+*.temp
+*.apk
+*.aab
+.env
+.env.local
+.env.development
+.env.production
+
+# Metro bundler cache
+.expo/
+.expo-shared/
+.expo-dev-cache/
+.expo-web/
+.expo-build/
+.expo-updates/
+
+# =========================
+# Python / FastAPI backend
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+*.env
+.env/
+.venv/
+venv/
+fastapi-env/
+instance/
+.cache/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+.DS_Store
+
+# =========================
+# System / Misc
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# VS Code / IDE settings
+.vscode/
+.idea/
